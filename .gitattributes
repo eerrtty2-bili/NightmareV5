@@ -1,0 +1,4 @@
+* -text
+*.pth binary
+*.safetensors binary
+*.bin binary
