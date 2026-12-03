@@ -1,0 +1,17 @@
+Nightmare V5
+Copyright (c) 2026 eerrtty2-bili
+
+本项目的模型架构、训练框架与部分代码衍生自 MiniMind 项目：
+  https://github.com/jingyaogong/minimind
+  Copyright (c) jingyaogong
+  以 Apache License 2.0 授权
+
+本项目在此基础上做了以下改动，改动部分同样以 Apache License 2.0 授权：
+  - 重新训练 64,000 规模 BPE 分词器
+  - MoE 结构下的预训练流程、长度分桶批处理、预分词数据管线
+  - SDPA 加性 padding mask 的注意力实现
+  - 加载、对话与打包脚本
+
+模型权重由上述代码与自有语料训练得到，其使用还应遵守训练数据及相关第三方资源的适用条款。
+
+分词器在自有合并语料上训练，语料来源与授权情况见项目文档记录。

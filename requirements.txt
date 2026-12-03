@@ -1,0 +1,4 @@
+torch>=2.4
+transformers>=4.44
+tokenizers>=0.19
+numpy>=1.26
