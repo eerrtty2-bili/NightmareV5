@@ -64,12 +64,13 @@ loss 轨迹（每 50 步记录一次的统计）：
 - **本仓库**：模型定义、加载/对话脚本、配置、Model Card、发布说明、SHA256 校验
 - **权重**：`v5_pre2_1536_moe.pth`，3,338,236,981 字节（3.11 GB），BF16 存储
   - SHA256 `7c2dce7eec96c45fda5ada67c3352b37fa92a8a080495028b3810521d48fd446`
-  - 权重单独分发（Release 或 Hugging Face），不进入 git 历史
+  - 权重下载：**[Hugging Face · eerrtty2/NightmareV5](https://huggingface.co/eerrtty2/NightmareV5)**（3.11 GB，已校验 SHA256）
 - **不含**：SFT/DPO 权重、推理服务代码、训练数据原文
 
 ## 快速开始
 
 ```bash
+# 权重：https://huggingface.co/eerrtty2/NightmareV5
 pip install -r requirements.txt
 # 把 v5_pre2_1536_moe.pth 放到 weights/ 下
 python chat_cli.py
